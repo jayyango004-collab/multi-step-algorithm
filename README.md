@@ -23,4 +23,8 @@ The program:
 4. Filters students below average
 
 ## Tests
+<<<<<<< HEAD
 Uses `console.assert()` for 5 test cases to validate correctness.
+=======
+Uses `console.assert()` for 5 test cases to validate correctness.
+>>>>>>> 096059be0abb3525e70df9c8af0803a66a6472c3
